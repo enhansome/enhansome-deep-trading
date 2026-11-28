@@ -462,7 +462,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:20:20.976Z",
+    "last_updated": "2026-11-28T22:05:23.482Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome resources for machine learning-based algorithmic trading",
@@ -474,7 +474,7 @@
       "open_issues": 16,
       "owner": "cbailes",
       "repo": "awesome-deep-trading",
-      "stars": 2070,
+      "stars": 2069,
       "topics": [
         "cryptocurrency",
         "deep-learning",
