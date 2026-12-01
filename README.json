@@ -56,7 +56,7 @@
             "open_issues": 11,
             "owner": "Yvictor",
             "repo": "TradingGym",
-            "stars": 1934,
+            "stars": 1933,
             "topics": [
               "backtest",
               "backtesting-trading-strategies",
@@ -237,7 +237,7 @@
             "open_issues": 2,
             "owner": "jiewwantan",
             "repo": "StarTrader",
-            "stars": 111,
+            "stars": 110,
             "topics": []
           },
           "first_seen": "2026-08-28T23:59:03.109Z"
@@ -462,7 +462,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:06:11.318Z",
+    "last_updated": "2026-12-01T05:39:02.819Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome resources for machine learning-based algorithmic trading",
